@@ -1,20 +1,3 @@
-03.12 17:57:17 | бот таърифи ва буйруқлар рўйхати янгиланди
-03.12 17:57:17 | цикл бошланди (330 дақиқа, обуна: 7, тузатиш: 0)
-03.12 18:00:21 | kech хабари: 2026-12-04 (5 дарс)
-03.12 18:00:22 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-03.12 18:00:22 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-03.12 18:00:25 | ХАТО -1001901267353 (2): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-03.12 18:00:29 | ХАТО -1001901267353 (3): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-03.12 18:00:39 | хабар: 7/8 манзилга етди
-03.12 23:27:20 | цикл тугади
-03.12 23:27:34 | бот таърифи ва буйруқлар рўйхати янгиланди
-03.12 23:27:36 | цикл бошланди (330 дақиқа, обуна: 7, тузатиш: 0)
-04.12 04:57:38 | цикл тугади
-04.12 04:57:50 | бот таърифи ва буйруқлар рўйхати янгиланди
-04.12 04:57:50 | цикл бошланди (330 дақиқа, обуна: 7, тузатиш: 0)
-04.12 08:00:24 | erta хабари: 2026-12-04 (5 дарс)
-04.12 08:00:24 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-04.12 08:00:24 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 04.12 08:00:28 | ХАТО -1001901267353 (2): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 04.12 08:00:31 | ХАТО -1001901267353 (3): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 04.12 08:00:37 | хабар: 7/8 манзилга етди
@@ -248,3 +231,20 @@
 09.12 22:36:50 | цикл тугади
 09.12 22:37:07 | бот таърифи ва буйруқлар рўйхати янгиланди
 09.12 22:37:07 | цикл бошланди (330 дақиқа, обуна: 7, тузатиш: 0)
+10.12 00:03:40 | эслатма: 10:30 (626 дақиқа қолди, 3 дарс)
+10.12 00:03:43 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+10.12 00:03:43 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+10.12 00:03:46 | ХАТО -1001901267353 (2): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+10.12 00:03:51 | ХАТО -1001901267353 (3): <urlopen error [Errno 104] Connection reset by peer>
+10.12 00:03:57 | хабар: 7/8 манзилга етди
+10.12 00:04:01 | ХАТО -1001901267353 (1): <urlopen error [Errno 104] Connection reset by peer>
+10.12 00:04:05 | ХАТО -1001901267353 (2): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+10.12 00:04:05 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+10.12 00:04:12 | ХАТО -1001901267353 (2): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+10.12 00:04:15 | ХАТО -1001901267353 (3): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+10.12 00:04:21 | хабар: 7/8 манзилга етди
+10.12 00:04:22 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+10.12 00:04:23 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+10.12 00:04:26 | ХАТО -1001901267353 (2): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+10.12 00:04:29 | ХАТО -1001901267353 (3): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+10.12 00:04:39 | хабар: 7/8 манзилга етди
