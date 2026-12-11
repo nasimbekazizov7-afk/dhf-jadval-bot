@@ -81,8 +81,8 @@ def build():
     out=[]
     for c in JADVAL:
         sem=[i for i,(n,k,d) in enumerate(c["rows"]) if k=="S"]
-        lim=4 if len(sem)==8 else 8
-        on1=c["rows"][sem[lim-1]][2] if len(sem)>=lim else None
+        bitta=(len(sem)<=8)          # 16 соатлик семинар — фақат битта якуний оралиқ
+        on1=None if bitta else (c["rows"][sem[7]][2] if len(sem)>=8 else None)
         oxir=c["rows"][-1][2]
         for tno,kind,ds in c["rows"]:
             y,m,dd=(int(x) for x in ds.split("-")); d=dt.date(y,m,dd)
@@ -95,7 +95,7 @@ def build():
                 r["who"]=[(g,eski_sem(c,d,g,t2),xona(c,d,g,rm)) for g,t2,rm in c["sems"]
                           if d>=NOV_SANA or g not in YANGI_GURUH]
                 if ds==on1: r["on"]="1-оралиқ назорат"
-                elif ds==oxir: r["on"]="2-оралиқ назорат"
+                elif ds==oxir: r["on"]=("Оралиқ назорат" if bitta else "2-оралиқ назорат")
             out.append(r)
     out.sort(key=lambda r:(r["d"],int(r["t"].split(":")[0])*60+int(r["t"].split(":")[1]),r["code"]))
     return out
