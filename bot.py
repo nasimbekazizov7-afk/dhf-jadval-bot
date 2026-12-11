@@ -56,6 +56,27 @@ def lxona(c,d,rm):
     if d>=NOV_SANA: return rm
     return ESKI_LROOM.get((c["kod"],c["pot"]),rm)
 
+# --- иш куни деб эълон қилинган дам олиш кунлари ---
+# {сана: қайси ҳафта куни жадвали бўйича (0=душанба … 5=шанба)}
+ISH_KUNI={dt.date(2026,12,12):3}        # 12.12.2026 шанба — ПАЙШАНБА жадвали бўйича
+
+def ish_wd(d):
+    """Ўша куни қайси ҳафта куни жадвали амал қилади"""
+    return ISH_KUNI.get(d,d.weekday())
+
+def qoshimcha_kunlar():
+    """Қўшимча иш кунини поток саналари кетма-кетлигига киритади.
+       Ўша кундан кейинги дарслар мос равишда бир поғона олдинга сурилади."""
+    for sana,wd in sorted(ISH_KUNI.items()):
+        iso=str(sana)
+        for c in JADVAL:
+            if str(wd) not in c["slots"]: continue
+            ds=[r[2] for r in c["rows"]]
+            if iso in ds or iso>max(ds): continue
+            yangi=sorted(ds+[iso])
+            for i,r in enumerate(c["rows"]): r[2]=yangi[i]
+qoshimcha_kunlar()
+
 def build():
     out=[]
     for c in JADVAL:
@@ -65,7 +86,7 @@ def build():
         oxir=c["rows"][-1][2]
         for tno,kind,ds in c["rows"]:
             y,m,dd=(int(x) for x in ds.split("-")); d=dt.date(y,m,dd)
-            t=c["slots"].get(str(d.weekday())) or list(c["slots"].values())[0]
+            t=c["slots"].get(str(ish_wd(d))) or list(c["slots"].values())[0]
             r=dict(d=d,t=t,code=c["kod"]+c["pot"],sd=c["sd"],pot=c["pn"],potk=c["potk"],gkod=c["gkod"],
                    kurs=c["kurs"],ru=c["ru"],tno=tno,top=c["tops"][tno-1],
                    ty=("Маъруза" if kind=="L" else "Семинар"))
@@ -350,6 +371,8 @@ def tanishuv(cid):
        "🔎 <b>Сана бўйича</b> — исталган санани ёзинг (<code>05.11</code> ёки "
        "<code>05.11.2026</code>), ўтган ва келгуси кунлар ҳам топилади\n"
        "📌 Шанба-якшанба куни «Бугун» ёки «Эртага» босилса — <b>душанбанинг</b> жадвали чиқади\n"
+       "📣 <b>12.12.2026 (шанба) — иш куни</b>: ўша куни <b>пайшанба</b> жадвали бўйича дарс бўлади, "
+       "ундан кейинги дарслар мос равишда сурилди\n"
        "🔔 <b>Эслатма</b> — кечқурун <b>18:00</b> да эртанги кун, эрталаб <b>08:00</b> да "
        "бугунги кун, ҳар дарсдан <b>10 дақиқа олдин</b> — эслатма\n"
        "❗️ Оралиқ назорат дарслари алоҳида белгиланади\n\n"
@@ -605,9 +628,10 @@ def kun_javobi(day,nom):
 
 def week_text(today,keyingi=False):
     mon=today-dt.timedelta(days=today.weekday())
-    if keyingi or today.weekday()>=5: mon=mon+dt.timedelta(days=7)
-    kunlar=[mon+dt.timedelta(days=i) for i in range(5)]
-    sarlavha=("🗓 <b>%s — %s</b> ҳафтаси\n"%(kunlar[0].strftime("%d.%m"),kunlar[-1].strftime("%d.%m.%Y")))
+    if keyingi or (today.weekday()>=5 and not dars_bormi(today)):
+        mon=mon+dt.timedelta(days=7)
+    kunlar=[mon+dt.timedelta(days=i) for i in range(6)]
+    sarlavha=("🗓 <b>%s — %s</b> ҳафтаси\n"%(kunlar[0].strftime("%d.%m"),kunlar[4].strftime("%d.%m.%Y")))
     bor=[d for d in kunlar if dars_bormi(d)]
     if not bor: return sarlavha+"\nБу ҳафтада дарс йўқ."
     return sarlavha+"\n"+"\n\n".join(kun_matni(d) for d in bor)
@@ -747,9 +771,10 @@ WT=[5000,3000,3000,4704]
 def hafta_docx(mon):
     """mon — ҳафтанинг душанбаси; .docx файл байтларини қайтаради"""
     import io,zipfile,collections
-    kunlar=[mon+dt.timedelta(days=i) for i in range(5)]
+    kunlar=[mon+dt.timedelta(days=i) for i in range(6)]
     parts=[_par("ҲАФТАЛИК ДАРС ЖАДВАЛИ",True,28,"center"),
-           _par("%s – %s"%(kunlar[0].strftime("%d.%m.%Y"),kunlar[-1].strftime("%d.%m.%Y")),
+           _par("%s – %s"%(kunlar[0].strftime("%d.%m.%Y"),
+                            (kunlar[5] if dars_bormi(kunlar[5]) else kunlar[4]).strftime("%d.%m.%Y")),
                 False,20,"center",120)]
     mar=collections.Counter(); sem=collections.Counter()
     bor=False
@@ -882,7 +907,7 @@ def vazifa():
     erta=yaqin_kun(today+dt.timedelta(days=1)) or (today+dt.timedelta(days=1))
     if now.hour==18 and not already("kech-%s"%erta): kunlik(erta,"kech"); saqla()
     if now.hour==8 and dars_bormi(today) and not already("erta-%s"%today): kunlik(today,"erta"); saqla()
-    if today.weekday()<5:
+    if today.weekday()<5 or dars_bormi(today):
         for slot in SLOTLAR():
             hh,mm=(int(x) for x in slot.split(":"))
             start=now.replace(hour=hh,minute=mm,second=0,microsecond=0)
