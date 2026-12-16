@@ -1,9 +1,3 @@
-12.12 01:08:33 | хабар: 7/8 манзилга етди
-12.12 01:08:34 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-12.12 01:08:35 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-12.12 01:08:38 | ХАТО -1001901267353 (2): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-12.12 01:08:41 | ХАТО -1001901267353 (3): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-12.12 01:08:47 | хабар: 7/8 манзилга етди
 12.12 03:03:59 | эслатма: 10:30 (446 дақиқа қолди, 3 дарс)
 12.12 03:04:00 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 12.12 03:04:00 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
@@ -248,3 +242,9 @@
 16.12 23:27:14 | цикл тугади
 16.12 23:27:29 | бот таърифи ва буйруқлар рўйхати янгиланди
 16.12 23:27:29 | цикл бошланди (330 дақиқа, обуна: 7, тузатиш: 0)
+17.12 02:38:08 | kech хабари: 2026-12-18 (5 дарс)
+17.12 02:38:09 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+17.12 02:38:09 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+17.12 02:38:12 | ХАТО -1001901267353 (2): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+17.12 02:38:15 | ХАТО -1001901267353 (3): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+17.12 02:38:21 | хабар: 7/8 манзилга етди
