@@ -1,9 +1,3 @@
-12.12 03:04:00 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-12.12 03:04:03 | ХАТО -1001901267353 (2): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-12.12 03:04:07 | ХАТО -1001901267353 (3): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-12.12 03:04:13 | хабар: 7/8 манзилга етди
-12.12 03:04:14 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-12.12 03:04:15 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 12.12 03:04:18 | ХАТО -1001901267353 (2): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 12.12 03:04:21 | ХАТО -1001901267353 (3): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 12.12 03:04:27 | хабар: 7/8 манзилга етди
@@ -248,3 +242,9 @@
 17.12 02:38:21 | хабар: 7/8 манзилга етди
 17.12 04:57:43 | бот таърифи ва буйруқлар рўйхати янгиланди
 17.12 04:57:43 | цикл бошланди (330 дақиқа, обуна: 7, тузатиш: 0)
+17.12 08:00:06 | erta хабари: 2026-12-17 (9 дарс)
+17.12 08:00:06 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+17.12 08:00:06 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+17.12 08:00:10 | ХАТО -1001901267353 (2): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+17.12 08:00:13 | ХАТО -1001901267353 (3): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+17.12 08:00:19 | хабар: 7/8 манзилга етди
