@@ -1,5 +1,4 @@
 16.12 04:51:28 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-16.12 04:51:28 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 16.12 04:51:32 | ХАТО -1001901267353 (2): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 16.12 04:51:35 | ХАТО -1001901267353 (3): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 16.12 04:51:41 | хабар: 7/8 манзилга етди
@@ -248,3 +247,4 @@
 21.12 19:06:53 | цикл тугади
 21.12 19:07:09 | бот таърифи ва буйруқлар рўйхати янгиланди
 21.12 19:07:11 | цикл бошланди (330 дақиқа, обуна: 7, тузатиш: 0)
+22.12 00:37:38 | цикл тугади
