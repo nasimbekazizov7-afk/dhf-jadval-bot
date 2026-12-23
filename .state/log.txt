@@ -1,5 +1,4 @@
 17.12 08:50:22 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-17.12 08:50:22 | ХАТО -1001901267353 (1): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 17.12 08:50:26 | ХАТО -1001901267353 (2): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 17.12 08:50:29 | ХАТО -1001901267353 (3): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 17.12 08:50:35 | хабар: 7/8 манзилга етди
@@ -248,3 +247,4 @@
 23.12 08:00:07 | ХАТО -1001901267353 (2): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 23.12 08:00:10 | ХАТО -1001901267353 (3): 400 {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 23.12 08:00:16 | хабар: 7/8 манзилга етди
+23.12 08:49:47 | бугун 9:00 да дарс йўқ
